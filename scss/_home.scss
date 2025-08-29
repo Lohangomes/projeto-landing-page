@@ -1,0 +1,269 @@
+.s-principal {
+  padding-top: 14rem;
+  padding-bottom: 12rem;
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    position: absolute;
+    content: "";
+    background: url(../images/bg-tablet-pattern.svg) no-repeat;
+    background-size: auto;
+    width: 60rem;
+    height: 90rem;
+    right: 0;
+    top: -220px;
+    z-index: -1;
+  }
+
+  &::before {
+    position: absolute;
+    content: "";
+    background: url(../images/bg-tablet-pattern.svg) no-repeat;
+    width: 60rem;
+    height: 60rem;
+    background-size: contain;
+    left: -300px;
+    bottom: 300px;
+    z-index: -1;
+  }
+
+  .conteudo-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .texto {
+      width: 100%;
+      max-width: 48rem;
+
+      h1 {
+        margin-bottom: 3.6rem;
+      }
+
+      p {
+        margin-bottom: 3.6rem;
+        max-width: 35rem;
+      }
+    }
+  }
+
+  .informacao {
+    padding-top: 9rem;
+    padding-bottom: 13rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+
+    .left {
+      width: 100%;
+      max-width: 46rem;
+
+      h2 {
+        margin-bottom: 3.5rem;
+      }
+      p {
+        max-width: 36rem;
+      }
+    }
+  }
+
+  .comentarios {
+    width: 100%;
+
+    h2 {
+      margin-bottom: 10rem;
+      text-align: center;
+    }
+    .principal-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: 100%;
+      justify-content: center;
+      gap: 3rem;
+      margin-bottom: 4rem;
+      transform: translateX(290px);
+      transition: transform 0.3s;
+    }
+
+    .paginador {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+
+      .paginando {
+        margin-bottom: 3rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        display: none;
+        span {
+          cursor: pointer;
+          width: 1.5rem;
+          height: 1.5rem;
+          border-radius: 50%;
+          border: 1px solid hsla(12, 88%, 59%, 0.5);
+          transition: all 0.3s ease;
+          &:hover {
+            background-color: hsl(12, 88%, 59%);
+          }
+          &.ativo {
+            background-color: hsl(12, 88%, 59%);
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1200px) {
+    .conteudo-top {
+      .texto {
+        max-width: 50rem;
+        h1 {
+          font-size: 4.8rem;
+        }
+      }
+      .image-desktop {
+        max-width: 70%;
+      }
+    }
+
+    .informacao {
+      .left {
+        max-width: 40rem;
+      }
+    }
+  }
+
+  @media (max-width: 998px) {
+    &::before {
+      display: none;
+    }
+    .conteudo-top {
+      flex-direction: column-reverse;
+
+      .texto {
+        text-align: center;
+        max-width: 100%;
+
+        p {
+          max-width: 100%;
+        }
+      }
+
+      .image-desktop {
+        max-width: 100%;
+      }
+    }
+
+    .informacao {
+      flex-direction: column;
+
+      .left {
+        text-align: center;
+        max-width: 100%;
+        margin-bottom: 3rem;
+        p {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    &::after {
+      position: absolute;
+      content: "";
+      background: url(../images/bg-tablet-pattern.svg) no-repeat;
+      background-size: cover;
+      width: 50rem;
+      height: 50rem;
+      left: 30px;
+      top: -85px;
+      z-index: -1;
+    }
+
+    &::before {
+      width: 30rem;
+      height: 30rem;
+      left: 211px;
+      top: 580px;
+      display: block;
+    }
+
+    .conteudo-top {
+      .texto {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 3.5rem;
+        h1 {
+          font-size: 4rem;
+          max-width: 38rem;
+          margin-bottom: 1.5rem;
+        }
+
+        p {
+          max-width: 90%;
+        }
+      }
+    }
+
+    .informacao {
+      .left {
+        h2 {
+          font-size: 3.5rem;
+        }
+      }
+    }
+
+    .comentarios {
+      h2 {
+        font-size: 3.5rem;
+      }
+
+      .paginador {
+        .paginando {
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+.trabalhando-todo-dia {
+  padding-top: 9rem;
+  padding-bottom: 9rem;
+  background-color: hsl(12, 88%, 59%);
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  h2 {
+    color: #ffffff;
+    max-width: 53rem;
+    // stroke: antiquewhite;
+    // fill: #ffffff;
+  }
+
+  @media (max-width: 768px) {
+    text-align: center;
+    .container {
+      flex-direction: column;
+    }
+
+    h2 {
+      margin-bottom: 3rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    h2 {
+      font-size: 3rem;
+      max-width: 26rem;
+    }
+  }
+}

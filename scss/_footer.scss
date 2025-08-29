@@ -1,0 +1,138 @@
+footer {
+  background-color: $Blue-950;
+  padding-block: 7rem;
+  .container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+
+      a {
+        svg {
+          path {
+            transition: all 0.3s ease;
+          }
+          &:hover path {
+            fill: hsl(12, 88%, 59%);
+            stroke: hsl(12, 88%, 59%);
+          }
+        }
+      }
+    }
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 40rem;
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+
+      li {
+        &:hover {
+          a {
+            opacity: 0.6;
+          }
+        }
+      }
+
+      a {
+        transition: all 0.3s ease;
+        color: #ffffff;
+      }
+    }
+  }
+
+  .mini-form {
+    width: 100%;
+    max-width: 35rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+
+    form {
+      input {
+        padding: 1.5rem 2.5rem;
+        border-radius: 2.5rem;
+        background-color: #ffffff;
+        border: 0;
+        outline: none;
+      }
+      .btn-primario {
+        margin-left: 1rem;
+      }
+    }
+
+    p {
+      color: rgba(255, 255, 255, 0.6);
+      text-align: right;
+    }
+  }
+
+  @media (max-width: 1200px) {
+    nav {
+      max-width: 30rem;
+    }
+  }
+
+  @media (max-width: 998px) {
+    .container {
+      flex-direction: column-reverse;
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .left {
+      flex-direction: column-reverse;
+      gap: 4rem;
+      .logo {
+        margin: 0 auto;
+      }
+      ul {
+        margin-bottom: 2rem;
+
+        a {
+          img {
+            width: 3rem;
+            height: 3rem;
+          }
+        }
+      }
+    }
+
+    nav {
+      max-width: 45rem;
+    }
+
+    .mini-form {
+      p {
+        display: none;
+      }
+    }
+
+    p {
+      text-align: center;
+      margin-top: 4rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+  }
+
+  @media (max-width: 480px) {
+    nav {
+      max-width: 30rem;
+    }
+
+  }
+}
